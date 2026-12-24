@@ -3,7 +3,7 @@
 
 Anggota :
 * Gami Gonniyu Wijaksani (101022400274)
-* Sherly Novita Putri Gulo (10102243009)
+* Sherly Novita Putri Gulo (101022430009)
 * Hizki Al Kindhi (101022430012)
 
 Link terkait :
