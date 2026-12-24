@@ -1,7 +1,7 @@
 # Smart AC Power Monitoring Berbasis Edge-AI (TinyML) & FreeRTOS
 **Tugas Besar Sistem Tertanam – Kelompok 5 / EL-48-05**
 
-## **Anggota**
+Anggota :
 * Gami Gonniyu Wijaksani (101022400274)
 * Hizki Al Kindhi (101022430012)
 * Sherly Novita Putri Gulo (10102243009)
